@@ -1,6 +1,6 @@
 ### Mobius Server Usage
 
-* [Resource fork support in Mobius](https://github.com/jhalter/mobius/wiki/Mobius-Server-Resource-Fork-Support)
+* [Resource fork support in Mobius](https://github.com/jhalter/mobius/wiki/Resource-fork-support-in-Mobius)
 
 ### Client Screenshots
 
