@@ -17,7 +17,7 @@ Accept-Charset: iso-8859-1,*,utf-8
 
 This is presumably some long defunct advertising partner from the early 2000's.  
 
-By creating a hosts file entry one could redirect this request to a web server under their control, but it's not clear what kind of response payload the 1.9 client is expecting.
+By creating a hosts file entry one could redirect this request to a web server under their control, but it's not clear what kind of response payload the 1.9 client is expecting.  It could be anything really.  Maybe XML defining a bunch of banners to rotate through?  If anyone knows, please reach out!
 
 
 ## How to set Hosts file entries in Mac OS 9
