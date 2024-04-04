@@ -1,5 +1,3 @@
-# The mystery of Hotline 1.9.2 banners
-
 The original Hotline 1.9.2 client has an annoying quirk where upon connecting to a server it leaves an incomplete task "Loading banner image...".
 
 <img width="439" alt="Screenshot 2024-04-04 at 1 00 50 PM" src="https://github.com/jhalter/mobius/assets/868228/d80f3a1b-adac-4036-90f3-6391c1d48d74">
